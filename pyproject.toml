@@ -1,0 +1,18 @@
+[project]
+name = "llms-judge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "openai>=2.13.0",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+    "pyyaml>=6.0.3",
+    "scipy>=1.15.3",
+    "tiktoken>=0.12.0",
+    "tqdm>=4.67.1",
+]
